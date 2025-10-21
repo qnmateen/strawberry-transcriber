@@ -1,0 +1,83 @@
+# Strawberry .gitignore
+
+# Environment variables (contains API keys)
+.env
+.env.local
+.env.*.local
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+venv/
+env/
+ENV/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+
+# Transcription outputs (user data)
+# Note: requirements.txt and env_example.txt are NOT ignored
+outputs/
+transcriptions/
+output*.txt
+transcript*.txt
+*.srt
+*.vtt
+*.zip
+
+# User configuration (stored in home directory anyway)
+config.json
+history.json
+
+# Logs
+*.log
+logs/
+
+# OS
+Thumbs.db
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Temporary files
+*.tmp
+*.temp
+.cache/
+
+# Package files (if you build distributable)
+*.dmg
+*.exe
+*.msi
+*.pkg
+*.deb
+*.rpm
